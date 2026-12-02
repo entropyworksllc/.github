@@ -23,5 +23,4 @@ A major goal is to connect standards and research with practical implementations
 
 EntropyWorks is an independent effort. Sponsorship supports my time and the resources needed for open-source software development, hardware prototyping, documentation, interoperability work, and participation in the standards communities behind this work.
 
-❤️ [Sponsor EntropyWorks on GitHub](https://github.com/sponsors/entropyworksllc)# .github
-Public profile and community information for Entropy Works LLC
+❤️ [Sponsor EntropyWorks on GitHub](https://github.com/sponsors/entropyworksllc)
